@@ -1,0 +1,168 @@
+:root{
+    --bg:#08140f;
+    --card:#12231b;
+    --card2:#173026;
+    --green:#0d8f63;
+    --green2:#16b37a;
+    --text:#eef7f2;
+    --muted:#9db6aa;
+    --border:#244336;
+    --radius:20px;
+}
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    -webkit-tap-highlight-color:transparent;
+}
+
+body{
+    background:var(--bg);
+    color:var(--text);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+}
+
+.app{
+    max-width:700px;
+    margin:auto;
+    padding:20px 16px 100px;
+}
+
+.header{
+    margin-bottom:20px;
+}
+
+.header h1{
+    font-size:38px;
+    font-weight:700;
+    margin-bottom:8px;
+}
+
+.greeting{
+    color:var(--muted);
+    font-size:18px;
+}
+
+.date{
+    margin-top:4px;
+    color:var(--muted);
+    font-size:15px;
+}
+
+.card{
+    background:linear-gradient(180deg,var(--card),var(--card2));
+    border:1px solid var(--border);
+    border-radius:var(--radius);
+    padding:20px;
+    margin-bottom:18px;
+    box-shadow:0 8px 30px rgba(0,0,0,.25);
+}
+
+.card h2{
+    margin-bottom:18px;
+    font-size:24px;
+}
+
+.progress{
+    height:14px;
+    background:#22352c;
+    border-radius:999px;
+    overflow:hidden;
+}
+
+.progress-fill{
+    width:0%;
+    height:100%;
+    background:linear-gradient(90deg,var(--green),var(--green2));
+    border-radius:999px;
+    transition:.3s;
+}
+
+.progress-text{
+    margin-top:14px;
+    font-size:20px;
+    font-weight:700;
+}
+
+.streak{
+    margin-top:10px;
+    color:#ffb347;
+    font-size:18px;
+}
+
+.time-row{
+    display:flex;
+    justify-content:space-between;
+    padding:14px 0;
+    border-bottom:1px solid rgba(255,255,255,.06);
+}
+
+.time-row:last-child{
+    border:none;
+}
+
+#addButton{
+    width:42px;
+    height:42px;
+    border:none;
+    border-radius:50%;
+    background:var(--green);
+    color:white;
+    font-size:26px;
+}
+
+.section-header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:14px;
+}
+
+.bottomNav{
+    position:fixed;
+    left:0;
+    right:0;
+    bottom:0;
+    height:76px;
+    background:#102019;
+    border-top:1px solid var(--border);
+
+    display:flex;
+    justify-content:space-around;
+    align-items:center;
+
+    backdrop-filter:blur(20px);
+}
+
+.bottomNav button{
+    background:none;
+    border:none;
+    color:#b6c8be;
+    font-size:13px;
+
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:4px;
+}
+
+.bottomNav button.active{
+    color:white;
+}
+
+.bottomNav span{
+    font-size:12px;
+}
+
+#taskList{
+    display:flex;
+    flex-direction:column;
+    gap:10px;
+}
+
+.task{
+    background:#20352b;
+    border-radius:14px;
+    padding:14px;
+}
